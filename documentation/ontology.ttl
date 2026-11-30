@@ -50,7 +50,8 @@
                                                                                             _:genid15 ,
                                                                                             _:genid16 ,
                                                                                             _:genid17 ,
-                                                                                            _:genid18 .
+                                                                                            _:genid18 ,
+                                                                                            _:genid19 .
 
 _:genid1 <http://xmlns.com/foaf/0.1/name> "Socorro Bernardos" ;
           <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
@@ -75,13 +76,13 @@ _:genid7 rdfs:label "GeoSPARQL"@en ,
                      "GeoSPARQL"@es ;
           <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.opengis.net/ont/geosparql> .
 
-_:genid8 rdfs:label "Infraestructura (edintinf)"@es ,
-                     "Infrastructure (edintinf)"@en ;
-          <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/infraestructura> .
-
-_:genid9 rdfs:label "OGC Simple Features"@en ,
+_:genid8 rdfs:label "OGC Simple Features"@en ,
                      "OGC Simple Features"@es ;
           <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.opengis.net/ont/sf> .
+
+_:genid9 rdfs:label "Callejero (escjr)"@es ,
+                     "Street catalogue (escjr)"@en ;
+          <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero> .
 
 _:genid10 rdfs:label "GeoNames"@en ,
                       "GeoNames"@es ;
@@ -95,29 +96,33 @@ _:genid12 rdfs:label "Dirección Postal (esdir)"@es ,
                       "Postal Address (esdir)"@en ;
            <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal> .
 
-_:genid13 rdfs:label "Territorio (esadm)"@es ,
-                      "Territory (esadm)"@en ;
-           <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio> .
+_:genid13 rdfs:label "Infraestructura (edintinf)"@es ,
+                      "Infrastructure (edintinf)"@en ;
+           <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/infraestructura> .
 
-_:genid14 rdfs:label "OWL-Time"@en ,
+_:genid14 rdfs:label "Agenda de Eventos"@es ,
+                      "Event Agenda"@en ;
+           <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/agenda> .
+
+_:genid15 rdfs:label "OWL-Time"@en ,
                       "OWL-Time"@es ;
            <https://w3id.org/widoco/vocab#vocabularyIRI> <http://www.w3.org/2006/time> .
 
-_:genid15 rdfs:label "Traffic (Ciudades Abiertas)"@en ,
+_:genid16 rdfs:label "Traffic (Ciudades Abiertas)"@en ,
                       "Tráfico (Ciudades Abiertas)"@es ;
            <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.ciudadesabiertas.es/def/transporte/trafico> .
 
-_:genid16 rdfs:label "geo_core (IGN)"@en ,
+_:genid17 rdfs:label "geo_core (IGN)"@en ,
                       "geo_core (IGN)"@es ;
            <https://w3id.org/widoco/vocab#vocabularyIRI> <https://datos.ign.es/def/geo_core> .
-
-_:genid17 rdfs:label "Callejero (escjr)"@es ,
-                      "Street catalogue (escjr)"@en ;
-           <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero> .
 
 _:genid18 rdfs:label "Commercial Establishments (edintcom)"@en ,
                       "Establecimientos Comerciales (edintcom)"@es ;
            <https://w3id.org/widoco/vocab#vocabularyIRI> <https://edint.es/def/censo-locales> .
+
+_:genid19 rdfs:label "Territorio (esadm)"@es ,
+                      "Territory (esadm)"@en ;
+           <https://w3id.org/widoco/vocab#vocabularyIRI> <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio> .
 
 #################################################################
 #    Annotation properties

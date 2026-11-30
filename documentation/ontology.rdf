@@ -60,6 +60,7 @@
         <vocab:vocabularyLabel rdf:nodeID="genid16"/>
         <vocab:vocabularyLabel rdf:nodeID="genid17"/>
         <vocab:vocabularyLabel rdf:nodeID="genid18"/>
+        <vocab:vocabularyLabel rdf:nodeID="genid19"/>
     </owl:Ontology>
     <rdf:Description rdf:nodeID="genid1">
         <foaf:name>Socorro Bernardos</foaf:name>
@@ -92,14 +93,14 @@
         <vocab:vocabularyIRI rdf:resource="http://www.opengis.net/ont/geosparql"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid8">
-        <rdfs:label xml:lang="es">Infraestructura (edintinf)</rdfs:label>
-        <rdfs:label xml:lang="en">Infrastructure (edintinf)</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/infraestructura"/>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid9">
         <rdfs:label xml:lang="en">OGC Simple Features</rdfs:label>
         <rdfs:label xml:lang="es">OGC Simple Features</rdfs:label>
         <vocab:vocabularyIRI rdf:resource="http://www.opengis.net/ont/sf"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid9">
+        <rdfs:label xml:lang="es">Callejero (escjr)</rdfs:label>
+        <rdfs:label xml:lang="en">Street catalogue (escjr)</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid10">
         <rdfs:label xml:lang="en">GeoNames</rdfs:label>
@@ -117,34 +118,39 @@
         <vocab:vocabularyIRI rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/direccion-postal"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid13">
-        <rdfs:label xml:lang="es">Territorio (esadm)</rdfs:label>
-        <rdfs:label xml:lang="en">Territory (esadm)</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio"/>
+        <rdfs:label xml:lang="es">Infraestructura (edintinf)</rdfs:label>
+        <rdfs:label xml:lang="en">Infrastructure (edintinf)</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/infraestructura"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid14">
+        <rdfs:label xml:lang="es">Agenda de Eventos</rdfs:label>
+        <rdfs:label xml:lang="en">Event Agenda</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="https://edint.es/def/agenda"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid15">
         <rdfs:label xml:lang="en">OWL-Time</rdfs:label>
         <rdfs:label xml:lang="es">OWL-Time</rdfs:label>
         <vocab:vocabularyIRI rdf:resource="http://www.w3.org/2006/time"/>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid15">
+    <rdf:Description rdf:nodeID="genid16">
         <rdfs:label xml:lang="en">Traffic (Ciudades Abiertas)</rdfs:label>
         <rdfs:label xml:lang="es">Tráfico (Ciudades Abiertas)</rdfs:label>
         <vocab:vocabularyIRI rdf:resource="http://vocab.ciudadesabiertas.es/def/transporte/trafico"/>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid16">
+    <rdf:Description rdf:nodeID="genid17">
         <rdfs:label xml:lang="en">geo_core (IGN)</rdfs:label>
         <rdfs:label xml:lang="es">geo_core (IGN)</rdfs:label>
         <vocab:vocabularyIRI rdf:resource="https://datos.ign.es/def/geo_core"/>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid17">
-        <rdfs:label xml:lang="es">Callejero (escjr)</rdfs:label>
-        <rdfs:label xml:lang="en">Street catalogue (escjr)</rdfs:label>
-        <vocab:vocabularyIRI rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero"/>
     </rdf:Description>
     <rdf:Description rdf:nodeID="genid18">
         <rdfs:label xml:lang="en">Commercial Establishments (edintcom)</rdfs:label>
         <rdfs:label xml:lang="es">Establecimientos Comerciales (edintcom)</rdfs:label>
         <vocab:vocabularyIRI rdf:resource="https://edint.es/def/censo-locales"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid19">
+        <rdfs:label xml:lang="es">Territorio (esadm)</rdfs:label>
+        <rdfs:label xml:lang="en">Territory (esadm)</rdfs:label>
+        <vocab:vocabularyIRI rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio"/>
     </rdf:Description>
     
 

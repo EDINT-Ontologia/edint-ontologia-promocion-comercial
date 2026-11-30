@@ -4,7 +4,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
-@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix cc: <http://creativecommons.org/ns#> .
 
 @prefix edintkos: <https://edint.es/kos/> .
@@ -17,15 +17,15 @@
 #################################################################
 
 edintkos:CommercialCampaignType a skos:ConceptScheme ; 
-    dct:issued "2026-04-20"^^xsd:date ;
-    dct:modified "2026-04-20"^^xsd:date ;
+    dcterms:issued "2026-04-20"^^xsd:date ;
+    dcterms:modified "2026-04-20"^^xsd:date ;
     cc:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
     rdfs:comment "This concept scheme belongs to the set of controlled SKOS-based thesauri used by the ontologies from the EDINT data space."@en ;
     rdfs:comment "Este esquema de conceptos pertenece al conjunto de tesauros SKOS usados por las ontologías del espacio de datos EDINT."@es ;
     rdfs:label "Types of commercial events"@en ;
     rdfs:label "Tipos de evento comercial"@es ;
-    dct:title "Concept scheme grouping types of commercial events"@en ;
-    dct:title "Esquema de conceptos que agrupa tipos de eventos comerciales"@es ;
+    dcterms:title "Concept scheme grouping types of commercial events"@en ;
+    dcterms:title "Esquema de conceptos que agrupa tipos de eventos comerciales"@es ;
     skos:hasTopConcept edintkoscampaigntype:Voucher ;
     skos:hasTopConcept edintkoscampaigntype:Discount ;
     skos:hasTopConcept edintkoscampaigntype:Revitalization .
