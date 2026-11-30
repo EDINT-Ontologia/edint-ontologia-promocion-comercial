@@ -1,16 +1,16 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix edintcom: <https://edint.es/def/censo-locales#> .
-@prefix edintkoaccCamtype: <https://edint.es/kos/CommercialCampaignType/> .
+@prefix edintkoscampaigntype: <https://edint.es/kos/CommercialCampaignType/> .
 @prefix edintkoacctype: <https://edint.es/kos/CommercialEventType/> .
 @prefix edintpro: <https://edint.es/def/promocion-comercial#> .
 @prefix edintzone: <https://edint.es/def/zona-regulatoria#> .
 @prefix ex: <https://example.org/recurso/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
-@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
 @prefix esadm: <http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix schema: <http://schema.org/> .
+@prefix schema: <https://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 ex:CAMP-2026-USERA-001
@@ -23,7 +23,7 @@ ex:CAMP-2026-USERA-001
   edintpro:includesCommercialSpace ex:COM-USERA-0002;
   edintpro:numberOfCommercialSpaces 30;
   edintpro:locatedInZone ex:ZONA-USERA-001;
-  edintpro:hasCommercialCampaignType edintkoaccCamtype:Revitalization;
+  edintpro:hasCommercialCampaignType edintkoscampaigntype:Revitalization;
   rdfs:label "Usera Próxima" .
 
 ex:COM-CH-0001 a
@@ -51,14 +51,14 @@ ex:EV-2025-CH-001
 ex:ZONA-CHAMBERI-001 a edintzone:EconomicInterestZone;
   dcterms:identifier "ZONA-CHAMBERI-001";
   esadm:municipio ex:MADRID;
-  geosparql:hasGeometry ex:ZONA-CHAMBERI-001-geometry;
+  geo:hasGeometry ex:ZONA-CHAMBERI-001-geometry;
   rdfs:comment "Zona de interés económico asociada al Mercado de Chamberí, mercado tradicional de Madrid con origen en 1876 y reinaugurado en 1943, con accesos por Alonso Cano, García de Paredes y Viriato, y con presencia de restauración y cafetería-pastelería.";
   rdfs:label "Mercado de Chamberí" .
 
 ex:ZONA-USERA-001 a edintzone:EconomicInterestZone;
   dcterms:identifier "ZONA-USERA-001";
   esadm:municipio ex:MADRID;
-  geosparql:hasGeometry ex:ZONA-USERA-001-geometry;
+  geo:hasGeometry ex:ZONA-USERA-001-geometry;
   rdfs:comment "Zona Calle Marcelo Usera que es la columna vertebral del comercio en el distrito. Concentra gran variedad de tiendas de toda la vida mezcladas con negocios de la comunidad china, restaurantes, panaderías asiáticas y servicios";
   rdfs:label "Calle de Marcelo Usera" .
 
@@ -74,7 +74,7 @@ ex:CAMP-2026-USERA-001
   edintpro:includesCommercialSpace ex:COM-USERA-0001, ex:COM-USERA-0002;
   edintpro:numberOfCommercialSpaces 30;
   edintpro:locatedInZone ex:ZONA-USERA-001;
-  edintpro:hasCommercialCampaignType edintkoaccCamtype:Revitalization;
+  edintpro:hasCommercialCampaignType edintkoscampaigntype:Revitalization;
   rdfs:label "Usera Próxima" .
 
 ex:COM-USERA-0001 a edintcom:CommercialSpace;
@@ -86,6 +86,6 @@ ex:COM-USERA-0002 a edintcom:CommercialSpace;
 ex:ZONA-USERA-001 a edintzone:EconomicInterestZone;
   dcterms:identifier "ZONA-USERA-001";
   esadm:municipio ex:MADRID;
-  geosparql:hasGeometry ex:ZONA-USERA-001-geometry;
+  geo:hasGeometry ex:ZONA-USERA-001-geometry;
   rdfs:comment "Zona de interés económico de la calle de Marcelo Usera, eje comercial del distrito: concentra comercio tradicional junto a negocios de la comunidad china, restaurantes, panaderías asiáticas y servicios de proximidad.";
   rdfs:label "Calle de Marcelo Usera" .
