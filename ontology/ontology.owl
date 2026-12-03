@@ -30,11 +30,11 @@
      xmlns:edintveh="https://edint.es/def/censo-vehiculos#"
      xmlns:edintzone="https://edint.es/def/zona-regulatoria#">
     <owl:Ontology rdf:about="https://edint.es/def/promocion-comercial">
-        <owl:versionIRI rdf:resource="https://edint.es/def/promocion-comercial/0.2.1"/>
+        <owl:versionIRI rdf:resource="https://edint.es/def/promocion-comercial/0.2.2"/>
         <dcterms:abstract xml:lang="en">EDINT ontology providing a common vocabulary for representing the main entities and data related to commercial promotion, such as campaigns and events.</dcterms:abstract>
         <dcterms:abstract xml:lang="es">Ontología EDINT que proporciona un vocabulario común para la representación de las entidades y los datos principales relacionados con la promoción comercial, como campañas y eventos.</dcterms:abstract>
-        <dcterms:bibliographicCitation xml:lang="en">EDINT Commercial Promotion Ontology. EDINT. Revision: v0.2.1.</dcterms:bibliographicCitation>
-        <dcterms:bibliographicCitation xml:lang="es">Ontología EDINT de Promoción Comercial. EDINT. Revisión: v0.2.1.</dcterms:bibliographicCitation>
+        <dcterms:bibliographicCitation xml:lang="en">EDINT Commercial Promotion Ontology. EDINT. Revision: v0.2.2.</dcterms:bibliographicCitation>
+        <dcterms:bibliographicCitation xml:lang="es">Ontología EDINT de Promoción Comercial. EDINT. Revisión: v0.2.2.</dcterms:bibliographicCitation>
         <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-15</dcterms:created>
         <dcterms:creator>
             <rdf:Description>
@@ -68,9 +68,9 @@
         </dcterms:creator>
         <dcterms:description xml:lang="es">El propósito de esta ontología es proporcionar un vocabulario común para la representación de las entidades y los datos principales relacionados con la promoción comercial, como campañas y eventos.</dcterms:description>
         <dcterms:description xml:lang="en">The purpose of this ontology is to provide a common vocabulary for representing the main entities and data related to commecial promotion, such as campaigns and events.</dcterms:description>
-        <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</dcterms:issued>
+        <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</dcterms:issued>
         <dcterms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
-        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</dcterms:modified>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</dcterms:modified>
         <dcterms:publisher>
             <rdf:Description>
                 <foaf:homepage rdf:resource="https://www.femp.es/"/>
@@ -84,8 +84,8 @@
         <vann:preferredNamespaceUri>https://edint.es/def/promocion-comercial#</vann:preferredNamespaceUri>
         <rdfs:label xml:lang="en">Commercial Promotion</rdfs:label>
         <rdfs:label xml:lang="es">Promoción Comercial</rdfs:label>
-        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-promocion-comercial/releases/tag/v0.2.0"/>
-        <owl:versionInfo>0.2.1</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-promocion-comercial/releases/tag/v0.2.1"/>
+        <owl:versionInfo>0.2.2</owl:versionInfo>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-promocion-comercial"/>
         <schema:creativeWorkStatus xml:lang="en">Ontology Specification</schema:creativeWorkStatus>
         <schema:funding>Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)</schema:funding>
