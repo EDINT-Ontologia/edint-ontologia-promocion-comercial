@@ -3,7 +3,7 @@ prefixes:
   edintpro: "https://edint.es/def/promocion-comercial#"
   edintcom: "https://edint.es/def/censo-locales#"
   edintzone: "https://edint.es/def/zona-regulatoria#"
-  schema: "http://schema.org/"
+  schema: "https://schema.org/"
   dcterms: "http://purl.org/dc/terms/"
   geosparql: "http://www.opengis.net/ont/geosparql#"
   xsd: "http://www.w3.org/2001/XMLSchema#"

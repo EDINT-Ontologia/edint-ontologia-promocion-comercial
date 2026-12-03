@@ -2,7 +2,7 @@
 @prefix edintpro: <https://edint.es/def/promocion-comercial#>.
 
 @prefix edintzone: <https://edint.es/def/zona-regulatoria#>.
-@prefix schema: <http://schema.org/>.
+@prefix schema: <https://schema.org/>.
 @prefix dcterms: <http://purl.org/dc/terms/>.
 @prefix geosparql: <http://www.opengis.net/ont/geosparql#>.
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#>.

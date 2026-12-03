@@ -86,9 +86,9 @@
     ns1:statusCode "206"^^xsd:int .
 
 <https://astrea.linkeddata.es/shapes#03c05a2c3822fc6e393b3c2d7de8289d> a sh:PropertyShape ;
-    rdfs:isDefinedBy <http://schema.org/> ;
+    rdfs:isDefinedBy <https://schema.org/> ;
     sh:nodeKind sh:BlankNodeOrIRI ;
-    sh:path <http://schema.org/eventSchedule> .
+    sh:path <https://schema.org/eventSchedule> .
 
 <https://astrea.linkeddata.es/shapes#163744438032c52e32bf3c7c8bb195e8> a sh:NodeShape ;
     rdfs:isDefinedBy <http://www.opengis.net/ont/sf#> ;
@@ -111,14 +111,14 @@
         "start date"@en,
         "La fecha y hora de inicio del elemento (en formato de fecha ISO 8601)."@es,
         "fecha de inicio"@es ;
-    rdfs:isDefinedBy <http://schema.org> ;
+    rdfs:isDefinedBy <https://schema.org> ;
     sh:datatype xsd:dateTime ;
     sh:description "The start date and time of the item (in ISO 8601 date format)."@en,
         "La fecha y hora de inicio del elemento (en formato de fecha ISO 8601)."@es ;
     sh:name "start date"@en,
         "fecha de inicio"@es ;
     sh:nodeKind sh:Literal ;
-    sh:path <http://schema.org/startDate> ;
+    sh:path <https://schema.org/startDate> ;
     sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
 <https://astrea.linkeddata.es/shapes#1edec7068d03129d92604b36356d00db> sh:nodeKind sh:Literal .
@@ -128,14 +128,14 @@
         "end date"@en,
         "La fecha y hora de finalización del elemento (en formato de fecha ISO 8601)."@es,
         "fecha de finalización"@es ;
-    rdfs:isDefinedBy <http://schema.org> ;
+    rdfs:isDefinedBy <https://schema.org> ;
     sh:datatype xsd:dateTime ;
     sh:description "The end date and time of the item (in ISO 8601 date format)."@en,
         "end date"@en,
         "La fecha y hora de finalización del elemento (en formato de fecha ISO 8601)."@es ;
     sh:name "fecha de finalización"@es ;
     sh:nodeKind sh:Literal ;
-    sh:path <http://schema.org/endDate> ;
+    sh:path <https://schema.org/endDate> ;
     sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
 <https://astrea.linkeddata.es/shapes#2532894d090d3f1667f7f7b6da65df98> a sh:PropertyShape ;
@@ -169,9 +169,9 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
     sh:targetClass esadm:Ciudad .
 
 <https://astrea.linkeddata.es/shapes#2f858283a5e4e828c86ca4d2fb98191a> a sh:NodeShape ;
-    rdfs:isDefinedBy <http://schema.org/> ;
+    rdfs:isDefinedBy <https://schema.org/> ;
     sh:nodeKind sh:IRI ;
-    sh:targetClass <http://schema.org/Event> .
+    sh:targetClass <https://schema.org/Event> .
 
 <https://astrea.linkeddata.es/shapes#330da283db3326ab5d05f94f22ee8fce> a sh:PropertyShape ;
     rdfs:label "It relates en entity, especially a commercial space, event or campaign, to the zone where it is."@en,
@@ -349,9 +349,9 @@ Por esta razón, se utiliza geonames:R.ST como valor principal de la propiedad g
     sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
 <https://astrea.linkeddata.es/shapes#ad51544473071732e3e56905b9fe2462> a sh:NodeShape ;
-    rdfs:isDefinedBy <http://schema.org/> ;
+    rdfs:isDefinedBy <https://schema.org/> ;
     sh:nodeKind sh:IRI ;
-    sh:targetClass <http://schema.org/Schedule> .
+    sh:targetClass <https://schema.org/Schedule> .
 
 <https://astrea.linkeddata.es/shapes#aef1a78016b3598e01dd7671934b50b4> a sh:NodeShape ;
     rdfs:isDefinedBy skos: ;
@@ -480,14 +480,14 @@ Además de las propiedades asociadas a estas clases, y definidas en su correspon
         "opening hours"@en,
         "Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (\",\"). Los rangos de días u horas se especifican con un guion (-)."@es,
         "horario de apertura"@es ;
-    rdfs:isDefinedBy <http://schema.org> ;
+    rdfs:isDefinedBy <https://schema.org> ;
     sh:datatype xsd:string ;
     sh:description "The general opening hours for a business. Opening hours can be specified as a weekly time range, starting with days, then times per day. Multiple days can be listed with commas ',' separating each day. Day or time ranges are specified using a hyphen '-'."@en,
         "Horario general de apertura de un negocio. El horario se puede especificar como un rango semanal, comenzando por días y luego por horas al día. Se pueden indicar varios días separados por comas (\",\"). Los rangos de días u horas se especifican con un guion (-)."@es ;
     sh:name "opening hours"@en,
         "horario de apertura"@es ;
     sh:nodeKind sh:Literal ;
-    sh:path <http://schema.org/openingHours> ;
+    sh:path <https://schema.org/openingHours> ;
     sh:pattern ".*" .
 
 <https://astrea.linkeddata.es/shapes#f097725592be6811a9535c15104cbb83> a sh:NodeShape ;
@@ -527,7 +527,7 @@ Su nombre, que se especifica con la propiedad dct:title, es el proporcionado por
 <https://astrea.linkeddata.es/shapes#fea714d8c045434e5f46b5eb0696935c> a sh:PropertyShape ;
     sh:class esdir:DireccionPostal ;
     sh:nodeKind sh:BlankNodeOrIRI ;
-    sh:path <http://schema.org/address> .
+    sh:path <https://schema.org/address> .
 
 <https://astrea.linkeddata.es/shapes#ffeaf0d3664c31215f614a64f5bb45a5> a sh:NodeShape ;
     rdfs:isDefinedBy skos: ;
